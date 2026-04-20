@@ -1,0 +1,119 @@
+# ========================
+
+# Node modules
+
+# ========================
+
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# ========================
+
+# Environment variables
+
+# ========================
+
+.env
+.env.*
+!.env.example
+
+# ========================
+
+# Logs
+
+# ========================
+
+logs/
+*.log
+
+# ========================
+
+# Runtime data
+
+# ========================
+
+pids/
+*.pid
+*.seed
+*.pid.lock
+
+# ========================
+
+# Coverage / testing
+
+# ========================
+
+coverage/
+.nyc_output/
+
+# ========================
+
+# Build / cache
+
+# ========================
+
+dist/
+build/
+.cache/
+.tmp/
+
+# ========================
+
+# OS files
+
+# ========================
+
+.DS_Store
+Thumbs.db
+
+# ========================
+
+# Editor / IDE
+
+# ========================
+
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# ========================
+
+# Uploads (important)
+
+# ========================
+
+uploads/
+src/uploads/
+tmp/
+
+# ========================
+
+# Database files (if any)
+
+# ========================
+
+*.sqlite
+*.sqlite3
+
+# ========================
+
+# Misc
+
+# ========================
+
+*.zip
+*.tar.gz
+
+# ========================
+
+# Railway / deployment
+
+# ========================
+
+.vercel/
+.expo/
+.expo-shared/
